@@ -1,0 +1,60 @@
+## Threads
+Threads are the smallest sequence of programmed instructions that can be managed individually be a scheduler. The aim of threading in C++ is to improve performance and perform tasks in parallel. To create a thread:
+```cpp
+#include <thread>
+std::thread t1(<function>,<variables>,<variables>...);
+t1.join();
+```
+By calling `t1.join()`, the main thread will wait for t1 to reach the finish line before ending. Alternatively, you can use `t1.detach()` which detaches from the main process and will act on its own. 
+* To see if a process is joinable you can use `t1.joinable()`. 
+* To determine how many threads your hardware cna run concurrently `std::thread::hardware_concurrency();`
+* To pass a reference to a function the `std::ref()` can be used from the library `<functional>`
+* To include a class function you need to pass the class name `&DataProcessing::generateSamples`
+
+## Mutex
+Mutex is a way to synchronize the access of the common resource. A mutex uses the library `#include <mutex>` and is passes as a reference `std::mutex &mu>`
+The methods to use mutex are:
+```cpp
+#include <mutex>
+std::mutex mtx;
+
+// Method 1
+mtx.lock()
+/* Common data access */
+mtx.unlock()
+
+// Method 2
+{
+std::lock_guard<mutex> lck(mtx);
+/* Shared data access */
+}
+
+// Method 3
+{
+std::unique_lock<mutex> lck(mtx);
+/* Shared data access */
+}
+```
+Method 1 is the simplest method and is also not recommended as if the code fails, the data will be locked indefinitely. Method 2 locks the shared data within the scope, it locks in construction and unlocks during destruction. Method 3 locks the shared data within the scope and is able to lock or unlock without destruction. 
+* A mutex should not include sleep as you don't want to lock everyone out.
+
+## Condition Variables
+Condition variable is the synchronization primitives that enable threads to wait until a particular condition occurs. A condition variable uses the library `#include <condition_variable>` and is passes as a reference `std::condition_variable &cond>`
+```cpp
+#include <condition_variable>
+#include <mutex>
+std::condition_variable cond;
+
+void function1() {
+  cond.notify_one();
+  cond.notify_all();
+}
+
+void function2() {
+  std::unique_lock<mutex> locker(mtx);
+  cond.wait(lck, [](){ return !q.empty();});
+  /* Shared data access */
+  lck.unlock();
+}
+```
+The condition variable ensures that the thread will wait until `notify_one` or `notify_all` is called. The condition variable also takes in an addition parameter called the predicate which is a lambda function describing the condition for which the wait should continue or not. This ensures the thread is waiting without locking others out.
