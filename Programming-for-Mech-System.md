@@ -1,5 +1,11 @@
 ## Data Structures
+### Vector
+* Similar to array but more functionalities
+* Dynamically allocate memory (but take relatively long time to do so)
+
 ### Stack / Queue / Deque
+* Provide LIFO / FIFO Access
+* Can access both ends but cannot access middle
 
 ## Threads
 Threads are the smallest sequence of programmed instructions that can be managed individually be a scheduler. The aim of threading in C++ is to improve performance and perform tasks in parallel. To create a thread:
