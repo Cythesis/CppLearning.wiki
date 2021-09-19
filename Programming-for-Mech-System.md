@@ -2,6 +2,7 @@
 ### Vector
 * Similar to array but more functionalities
 * Dynamically allocate memory (but take relatively long time to do so)
+* Can access memory by position
 
 ### Stack / Queue / Deque
 * Provide LIFO / FIFO Access
