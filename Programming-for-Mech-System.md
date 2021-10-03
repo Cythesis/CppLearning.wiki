@@ -31,6 +31,12 @@ A graph has no roots. A graph consists of a set of nodes (vertices) and a set of
 * Graphs can be directed (digraph) or undirected. An undirected graph has edges that connect both ways while directed have edges in one direction. 
 * Graphs can be weighted or unweighted. Weighted graphs has edges associated with cost. 
 
+### Depth First Search
+Depth first search uses stack. Depth first search searches a path before moving on to another path.
+
+### Breadth First Search
+Breadth first search uses queue. Breadth first search explores all nodes around a node before moving onto another node.
+
 ## Data Structures
 ### Vector
 * Similar to an array but more functionalities
