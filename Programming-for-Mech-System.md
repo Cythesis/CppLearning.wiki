@@ -47,6 +47,12 @@ Breadth first search uses queue. Breadth first search explores all nodes around 
 * Provide LIFO / FIFO Access
 * Can access both ends but cannot access middle
 
+### Set
+* Ordered sequence based on value.
+
+### Map
+* Keys used to access associated values.
+
 ## Threads
 Threads are the smallest sequence of programmed instructions that can be managed individually by a scheduler. The aim of threading in C++ is to improve performance and perform tasks in parallel. To create a thread:
 ```cpp
