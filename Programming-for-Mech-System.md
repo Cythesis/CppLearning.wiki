@@ -1,10 +1,10 @@
 ## Trees and graphs
 A tree stores hierarchical data. It composes of nodes and edges (the link between nodes). A tree has N nodes and N-1 edges. Some of the terms used in tree structures are:
-* Root: the single topmost node
-* Children: the lower node
-* Parent: the upper node
-* Sibling: children's of the same node
-* Leaf: nodes with no child
+* **Root**: the single topmost node
+* **Children**: the lower node
+* **Parent**: the upper node
+* **Sibling**: children's of the same node
+* **Leaf**: nodes with no child
 
 
 ## Data Structures
