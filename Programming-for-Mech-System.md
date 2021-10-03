@@ -1,4 +1,5 @@
 ## Trees and graphs
+### Tree
 A tree stores hierarchical data. It composes of nodes and edges (the link between nodes). A tree has N nodes and N-1 edges. A tree can be called a recursive data structure. Some of the terms used in tree structures are:
 * **Root**: the single topmost node
 * **Children**: the lower node
@@ -25,7 +26,7 @@ Applications of tree structures include:
 * Organize data for quick search and insertion
 * Trie dictionary
 * Network routing algorithm
-
+### Graph
 
 ## Data Structures
 ### Vector
