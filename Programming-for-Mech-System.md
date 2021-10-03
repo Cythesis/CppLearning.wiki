@@ -1,7 +1,16 @@
+## Trees and graphs
+A tree stores hierarchical data. It composes of nodes and edges (the link between nodes). A tree has N nodes and N-1 edges. Some of the terms used in tree structures are:
+* root: the single topmost node
+* children: the lower node
+* parent: the upper node
+* sibling: children's of the same node
+* leaf: nodes with no child
+
+
 ## Data Structures
 ### Vector
-* Similar to array but more functionalities
-* Dynamically allocate memory (but take relatively long time to do so)
+* Similar to an array but more functionalities
+* Dynamically allocate memory (but take a relatively long time to do so)
 * Can access memory by position
 
 ### Stack / Queue / Deque
@@ -9,7 +18,7 @@
 * Can access both ends but cannot access middle
 
 ## Threads
-Threads are the smallest sequence of programmed instructions that can be managed individually be a scheduler. The aim of threading in C++ is to improve performance and perform tasks in parallel. To create a thread:
+Threads are the smallest sequence of programmed instructions that can be managed individually by a scheduler. The aim of threading in C++ is to improve performance and perform tasks in parallel. To create a thread:
 ```cpp
 #include <thread>
 std::thread t1(<function>,<variables>,<variables>...);
@@ -67,4 +76,4 @@ void function2() {
   lck.unlock();
 }
 ```
-The condition variable ensures that the thread will wait until `notify_one` or `notify_all` is called. The condition variable also takes in an addition parameter called the predicate which is a lambda function describing the condition for which the wait should continue or not. This ensures the thread is waiting without locking others out.
+The condition variable ensures that the thread will wait until `notify_one` or `notify_all` is called. The condition variable also takes in an additional parameter called the predicate which is a lambda function describing the condition for which the wait should continue or not. This ensures the thread is waiting without locking others out.
