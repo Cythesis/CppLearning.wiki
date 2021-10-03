@@ -1,10 +1,14 @@
 ## Trees and graphs
-A tree stores hierarchical data. It composes of nodes and edges (the link between nodes). A tree has N nodes and N-1 edges. Some of the terms used in tree structures are:
+A tree stores hierarchical data. It composes of nodes and edges (the link between nodes). A tree has N nodes and N-1 edges. A tree can be called a recursive data structure. Some of the terms used in tree structures are:
 * **Root**: the single topmost node
 * **Children**: the lower node
 * **Parent**: the upper node
 * **Sibling**: children's of the same node
 * **Leaf**: nodes with no child
+* **Ancestor**: All parents of a node
+* **Depth**: No. of edges in path from root to x
+* **Height**: No. of edges in longest path from x to a leaf
+
 
 
 ## Data Structures
