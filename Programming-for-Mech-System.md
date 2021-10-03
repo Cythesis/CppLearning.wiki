@@ -27,6 +27,7 @@ Applications of tree structures include:
 * Trie dictionary
 * Network routing algorithm
 ### Graph
+A graph has no roots. A graph consists of a set of nodes (vertices) and a set of edges that can connect to any other nodes.  A graph (G) is an ordered pair of a set (V) of vertices and a set of (E) of edges where G=(v,E). Graphs can be directed (digraph) or undirected. An undirected graph has edges that connect both ways while directed have edges in one direction. Graphs can be weighted or unweighted. Weighted graphs has edges associated with cost. 
 
 ## Data Structures
 ### Vector
