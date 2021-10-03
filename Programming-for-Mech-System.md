@@ -8,6 +8,16 @@ A tree stores hierarchical data. It composes of nodes and edges (the link betwee
 * **Ancestor**: All parents of a node
 * **Depth**: No. of edges in path from root to x
 * **Height**: No. of edges in longest path from x to a leaf
+* **Binary Tree**: A tree in which each node can have at most 2 children
+* **Generic Tree**: A tree in which each node can have any amount of children
+
+An example of a binary tree node can be created as shown:
+```cpp
+struct Node {
+  int data
+  Node* left;
+  Node* right;
+};
 
 
 
