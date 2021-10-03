@@ -18,7 +18,13 @@ struct Node {
   Node* left;
   Node* right;
 };
+```
 
+Applications of tree structures include:
+* Storing naturally hierarchical data
+* Organize data for quick search and insertion
+* Trie dictionary
+* Network routing algorithm
 
 
 ## Data Structures
