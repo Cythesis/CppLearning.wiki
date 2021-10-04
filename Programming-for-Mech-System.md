@@ -1,3 +1,10 @@
+## Fetching new content 
+To fetch new content from this subject, input these command in the terminal in your git directory:
+```
+git fetch origin subject
+git merge origin/subject --allow-unrelated-histories
+git push
+```
 ## Trees and graphs
 ### Tree
 A tree stores hierarchical data. It composes of nodes and edges (the link between nodes). A tree has N nodes and N-1 edges. A tree can be called a recursive data structure. Some of the terms used in tree structures are:
