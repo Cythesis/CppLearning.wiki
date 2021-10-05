@@ -52,7 +52,7 @@ Depth first search uses stack. Depth first search searches a path before moving 
 Breadth first search uses queue. Breadth first search explores all nodes around a node before moving onto another node.
 
 ### Search Example
-[https://github.com/Cythesis/CppLearning/blob/main/examples/BreadthFirstSearch.cpp](Can be found here)
+[Can be found here](https://github.com/Cythesis/CppLearning/blob/main/examples/BreadthFirstSearch.cpp)
 
 ## Data Structures
 ### Vector
