@@ -10,6 +10,7 @@ git push
 ```cpp
 /* Create shortcuts */
 ln -s <path>
+```
 
 ## Trees and graphs
 ### Tree
