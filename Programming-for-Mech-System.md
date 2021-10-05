@@ -13,6 +13,12 @@ ln -s <path>
 ```
 
 ## ROS
+### Sleep
+ROS Rate allows you to specify the rate at which you want the program to operate at (10Hz).
+```cpp
+ros::Rate loop_rate(10);
+loop_rate.sleep();
+```
 
 ## Trees and graphs
 ### Tree
