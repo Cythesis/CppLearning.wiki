@@ -145,7 +145,7 @@ The condition variable ensures that the thread will wait until `notify_one` or `
 int main() {
   std::random_device rd{};
   std::mt19937 gen{rd()};
-  std::normal_distribution<> d{5.0,1.0};
+  std::normal_distribution<> d{mean,std_dev};
   std::cout << d(gen) << std::endl;
 }
 ```
