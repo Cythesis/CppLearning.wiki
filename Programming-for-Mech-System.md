@@ -7,7 +7,7 @@ git push
 ```
 
 ## Linux Commands
-```cpp
+```linux
 /* Create shortcuts */
 ln -s <path>
 ```
