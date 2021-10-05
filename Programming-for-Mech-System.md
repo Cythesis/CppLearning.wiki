@@ -49,7 +49,10 @@ A graph has no roots. A graph consists of a set of nodes (vertices) and a set of
 Depth first search uses stack. Depth first search searches a path before moving on to another path.
 
 ### Breadth First Search
-Breadth first search uses queue. Breadth first search explores all nodes around a node before moving onto another node.
+Breadth first search uses queue. Breadth first search explores all nodes around a node before moving onto another node. Used to explore the shortest path to an destination. Does not include weights.
+
+### A*
+A* is a search method that is similar to BFS but uses weighted edges.
 
 ### Search Example
 [Can be found here](https://github.com/Cythesis/CppLearning/blob/main/examples/BreadthFirstSearch.cpp)
