@@ -135,3 +135,14 @@ void function2() {
 }
 ```
 The condition variable ensures that the thread will wait until `notify_one` or `notify_all` is called. The condition variable also takes in an additional parameter called the predicate which is a lambda function describing the condition for which the wait should continue or not. This ensures the thread is waiting without locking others out.
+
+## Others
+### Gaussian distribution
+```cpp
+#include <iostream>
+#include <random>
+std::random_device rd{};
+std::mt19937 gen{rd()};
+std::normal_distribution<> d{5.0,1.0};
+std::cout << d(gen) << std::endl;
+```
