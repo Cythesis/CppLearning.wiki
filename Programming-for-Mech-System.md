@@ -12,6 +12,8 @@ git push
 ln -s <path>
 ```
 
+## ROS
+
 ## Trees and graphs
 ### Tree
 A tree stores hierarchical data. It composes of nodes and edges (the link between nodes). A tree has N nodes and N-1 edges. A tree can be called a recursive data structure. Some of the terms used in tree structures are:
