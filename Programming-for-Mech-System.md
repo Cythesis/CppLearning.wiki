@@ -22,6 +22,13 @@ ROS Rate allows you to specify the rate at which you want the program to operate
 ros::Rate loop_rate(10);
 loop_rate.sleep();
 ```
+
+### ROS Message
+To convert ROS specific message to C++ messages you need to obtain the data:
+```cpp
+std_msgs::Float64 msg = 4;
+double value_x = msg.data;
+std::court << msg.data << std::endl;
 ### ROS commands
 List of ROS commands to be entered from the Linux terminal. Include `-h` to any command in order to display the help menu.
 * `rostopic list` : list of ros topics. include (-v) verbose mode for more information.
