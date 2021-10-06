@@ -19,6 +19,8 @@ ROS Rate allows you to specify the rate at which you want the program to operate
 ros::Rate loop_rate(10);
 loop_rate.sleep();
 ```
+### ROS commands
+* rostopic list: list of ros topics. include (-v) verbose mode for more information.
 
 ## Trees and graphs
 ### Tree
