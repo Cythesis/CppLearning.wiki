@@ -20,6 +20,7 @@ ros::Rate loop_rate(10);
 loop_rate.sleep();
 ```
 ### ROS commands
+List of ROS commands to be entered from the Linux terminal. Include `-h` to any command in order to display the help menu.
 * `rostopic list` : list of ros topics. include (-v) verbose mode for more information.
 * `rostopic info` :
 * `rostopic echo`
