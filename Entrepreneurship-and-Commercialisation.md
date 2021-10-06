@@ -1,3 +1,6 @@
+## Week 9
+
+
 ## Terminologies
 
 * Fixed cost: cost that incur regardless of operation (rent)
