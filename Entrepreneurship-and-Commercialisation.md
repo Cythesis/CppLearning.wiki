@@ -1,4 +1,16 @@
 ## Week 9
+### Start-up Cost
+Some initial costs for starting a business includes:
+* Business permit or license or
+registration fees
+• Market research expenses
+• Supplies and equipment
+• Computers and software
+• Utility connections
+• Insurance
+• Solicitor fees
+• Training
+• Etc.
 
 ### Terminologies
 
