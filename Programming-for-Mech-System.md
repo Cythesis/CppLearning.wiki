@@ -173,7 +173,7 @@ int main() {
 }
 ```
 ### Visualisation Histogram
-```
+```cpp
 #include <iostream>
 #include <iomanip>
 #include <string>
