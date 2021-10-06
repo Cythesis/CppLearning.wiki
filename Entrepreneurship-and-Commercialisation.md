@@ -1,3 +1,4 @@
 ## Terminologies
 
-> Fixed cost
+* Fixed cost: cost that incur regardless of operation (rent)
+* Variable cost: cost that incur due to operation (materials, electricity)
