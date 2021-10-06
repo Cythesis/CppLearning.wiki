@@ -6,4 +6,8 @@
 * Variable cost: cost that incur due to operation (materials, electricity)
 * Overhead cost:
 
+## Assessment Overview (Viva voce)
+* Random question for each student
+
+
 
