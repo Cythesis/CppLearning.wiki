@@ -10,6 +10,9 @@ git push
 ```cpp
 /* Create shortcuts */
 ln -s <path>
+
+/* Delete file */
+rm <path>
 ```
 
 ## ROS
