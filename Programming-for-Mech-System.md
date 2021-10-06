@@ -41,6 +41,7 @@ List of ROS commands to be entered from the Linux terminal. Include `-h` to any 
 * `rostopic pub` :
 * `rosrun <package_name> <executable_name>` :
 * `rosnode info` :
+* `rqt` :
 
 ## Trees and graphs
 ### Tree
