@@ -28,7 +28,7 @@ To obtain these cost there are these following method:
 
 ### Terminologies
 
-* Fixed cost: cost that incur regardless of operation (rent)
+* Fixed costs: also known as indirect costs or overhead costs, are business expenses that are not dependent on the level of goods or services produced by the business.
 * Variable cost: cost that incur due to operation (materials, electricity)
 * Overhead cost:
 
