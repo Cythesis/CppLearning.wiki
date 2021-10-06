@@ -34,8 +34,9 @@ std::court << msg.data << std::endl;
 List of ROS commands to be entered from the Linux terminal. Include `-h` to any command in order to display the help menu. Double tab to auto-complete.
 * `rostopic list` : list of ros topics. include (-v) verbose mode for more information.
 * `rostopic info` :
-* `rostopic echo`
+* `rostopic echo` :
 * `rosmsg info` :
+* `rostopic pub` :
 
 ## Trees and graphs
 ### Tree
