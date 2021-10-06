@@ -12,6 +12,14 @@ registration fees
 * Training
 * Etc.
 
+To obtain these cost there are these following method:
+* Equity Finance
+* Angel Finance
+* Venture Finance
+* Crowdfunding: Equity
+* Crowdfunding: Term Loans
+ 
+
 ### Terminologies
 
 * Fixed cost: cost that incur regardless of operation (rent)
