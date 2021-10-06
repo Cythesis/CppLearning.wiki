@@ -16,7 +16,8 @@ rm <path>
 ```
 
 ## ROS
-ROS is an example of Component Based Software Engineering Paradigm (CBSE).
+ROS is an example of Component Based Software Engineering Paradigm (CBSE). CBSE is an approach to software development that relies on software reuse. 
+Components are specified by their interfaces.
 ### Sleep
 ROS Rate allows you to specify the rate at which you want the program to operate at (10Hz).
 ```cpp
