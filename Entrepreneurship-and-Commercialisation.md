@@ -24,6 +24,7 @@ To obtain these cost there are these following method:
 * Labour
 * Software developer
 * Material (Inventory)
+* Depreciation of Equipment (Fixed cost)
  
 
 ### Terminologies
