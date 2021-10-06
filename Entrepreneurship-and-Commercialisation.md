@@ -1,0 +1,3 @@
+## Terminologies
+
+> Fixed cost
