@@ -18,6 +18,12 @@ To obtain these cost there are these following method:
 * Venture Finance
 * Crowdfunding: Equity
 * Crowdfunding: Term Loans
+
+### Running Cost
+* Warehouse
+* Labour
+* Software developer
+* Material (Inventory)
  
 
 ### Terminologies
