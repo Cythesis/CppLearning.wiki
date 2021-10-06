@@ -172,3 +172,21 @@ int main() {
   std::cout << d(gen) << std::endl;
 }
 ```
+### Visualisation Histogram
+```
+#include <iostream>
+#include <iomanip>
+#include <string>
+#include <map>
+#include <random>
+#include <cmath>
+
+std::map<int, int> hist{};
+for(int n=0; n<10000; ++n) {
+    ++hist[std::round(d(gen))];
+}
+for(auto p : hist) {
+    std::cout << std::setw(2)
+              << p.first << ' ' << std::string(p.second/200, '*') << '\n';
+}
+```
