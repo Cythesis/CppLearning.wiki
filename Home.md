@@ -1,1 +1,1 @@
-Temporary Page
+Access pages through the right hand menu bar.
