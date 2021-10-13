@@ -196,3 +196,28 @@ for(auto p : hist) {
               << p.first << ' ' << std::string(p.second/200, '*') << '\n';
 }
 ```
+### Min value array
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int data[8] = {2,4,5,6,1,3,4,5};
+    
+    int min, index, length = 0;
+    length = sizeof(data)/sizeof(*data);
+    
+    for (int i = 0; i < length; i++) {
+        if (data[i] < min) {
+            min = data[i];
+            index = i;
+        }
+    }
+    
+    cout << "Minimum value is: " << min << endl;
+    cout << "Minimum index is: " << index << endl;
+
+    return 0;
+}
+```
