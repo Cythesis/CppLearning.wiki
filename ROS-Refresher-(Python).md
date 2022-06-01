@@ -86,6 +86,21 @@ Your CMakeLists.txt file MUST follow this format otherwise your packages will no
 ## ROS Node
 A node really isn't much more than **an executable file** within a ROS package. ROS nodes use a ROS client library to communicate with other nodes. Nodes can **publish or subscribe** to a Topic. Nodes can also **provide or use** a Service.
 
+### ROS Client Library
+ROS client libraries allow nodes written in different programming languages to communicate:
+
+rospy = python client library
+roscpp = c++ client library
+
+## Useful ROS Commands
+- `roscore`
+- `rosnode list`
+- `rosnode info /rosout`
+- `rosrun [package_name] [node_name]`
+- `rosnode ping my_turtle`
+
+
+
 
 
 
