@@ -70,6 +70,23 @@ Your CMakeLists.txt file MUST follow this format otherwise your packages will no
 - **Tests to build** (catkin_add_gtest())
 - **Install rules** (install())
 
+## ROS Graph Concept
+[Nodes](http://wiki.ros.org/Nodes): A node is an executable that uses ROS to communicate with other nodes.
+
+[Messages](http://wiki.ros.org/Messages): ROS data type used when subscribing or publishing to a topic.
+
+[Topics](http://wiki.ros.org/Topics): Nodes can publish messages to a topic as well as subscribe to a topic to receive messages.
+
+[Master](http://wiki.ros.org/Master): Name service for ROS (i.e. helps nodes find each other)
+
+[rosout](http://wiki.ros.org/rosout): ROS equivalent of stdout/stderr
+
+[roscore](http://wiki.ros.org/roscore): Master + rosout + parameter server (parameter server will be introduced later)
+
+## ROS Node
+A node really isn't much more than **an executable file** within a ROS package. ROS nodes use a ROS client library to communicate with other nodes. Nodes can **publish or subscribe** to a Topic. Nodes can also **provide or use** a Service.
+
+
 
 
 
