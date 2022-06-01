@@ -29,3 +29,32 @@ catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
 # This is an example, do not try to run this
 # catkin_create_pkg <package_name> [depend1] [depend2] [depend3]
 ```
+
+## Package.xml
+Package.xml is a file that contains the project's:
+- Description
+
+### Description
+First update the description tag:
+```
+<description>The beginner_tutorials package</description>
+```
+Change the description to anything you like, but by convention the first sentence should be short while covering the scope of the package. If it is hard to describe the package in a single sentence then it might need to be broken up.
+
+### Dependencies
+Main tags are: <build_depend> and <exec_depend> which specify package needed to build and run respectively. Packages have to be added for build and run separately so remember to include build and exec dependencies:
+```
+<build_depend>roscpp</build_depend>
+<build_depend>rospy</build_depend>
+<build_depend>std_msgs</build_depend>
+
+<exec_depend>roscpp</exec_depend>
+<exec_depend>rospy</exec_depend>
+<exec_depend>std_msgs</exec_depend>
+```
+
+
+
+
+
+
