@@ -59,16 +59,16 @@ Main tags are: <build_depend> and <exec_depend> which specify package needed to 
 
 ## CMakeList.txt
 Your CMakeLists.txt file MUST follow this format otherwise your packages will not build correctly. The order in the configuration DOES count.
-- Required CMake Version (cmake_minimum_required)
-- Package Name (project())
-- Find other CMake/Catkin packages needed for build (find_package())
-- Enable Python module support (catkin_python_setup())
-- Message/Service/Action Generators (add_message_files(), add_service_files(), add_action_files())
-- Invoke message/service/action generation (generate_messages())
-- Specify package build info export (catkin_package())
-- Libraries/Executables to build (add_library()/add_executable()/target_link_libraries())
-- Tests to build (catkin_add_gtest())
-- Install rules (install())
+- **Required CMake Version** (cmake_minimum_required)
+- **Package Name** (project())
+- **Find other CMake/Catkin packages needed for build** (find_package())
+- **Enable Python module support** (catkin_python_setup())
+- **Message/Service/Action Generators** (add_message_files(), add_service_files(), add_action_files())
+- **Invoke message/service/action generation** (generate_messages())
+- **Specify package build info export** (catkin_package())
+- **Libraries/Executables to build** (add_library()/add_executable()/target_link_libraries())
+- **Tests to build** (catkin_add_gtest())
+- **Install rules** (install())
 
 
 
