@@ -1,4 +1,5 @@
 ## Creating a catkin workspace
+To create a workspace with name "catkin_ws", copy the following into your terminal:
 ```
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/
