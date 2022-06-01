@@ -15,6 +15,8 @@ In your terminal:
 ```
 cd ~/catkin_ws/src
 catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
+```
+```
 # This is an example, do not try to run this
 # catkin_create_pkg <package_name> [depend1] [depend2] [depend3]
 ```
