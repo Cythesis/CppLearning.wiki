@@ -1,3 +1,10 @@
+## Creating a catkin workspace
+```
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
+catkin_make
+```
+
 ## Changing ROS workspace folder
 To change workspace folder, add the path to bashrc and delete the previous one. Only the workspace at the end is chosen as the workspace.
 
