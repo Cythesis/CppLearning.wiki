@@ -17,6 +17,7 @@ In the bashrc source your workspace:
 ```
 source ~/catkin_ws/devel/setup.bash
 ```
+NOTE: You need to open a new terminal for the changes to take effect.
 
 ## Creating a ROS Package
 In your terminal:
