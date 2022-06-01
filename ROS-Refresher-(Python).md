@@ -177,7 +177,7 @@ int64 B
 int64 Sum
 ```
 
-### Message Creation
+### Message Creation (Rosmsg)
 In package.xml, include:
 ```
 <build_depend>message_generation</build_depend>
@@ -197,6 +197,67 @@ catkin_package(
   CATKIN_DEPENDS message_runtime ...
   ...)
 ```
+At add_message_files, include the name of your message file:
+```
+add_message_files(
+  FILES
+  Num.msg
+)
+```
+Finally, to ensure generate_messages() function is called, uncomment the following lines:
+```
+generate_messages(
+  DEPENDENCIES
+  std_msgs
+)
+```
+
+## Using Msg (Rosmsg)
+After making the message, you can show the msg info (in terminal) by:
+```
+rosmsg show [package]/[msg]
+# Or
+rosmsg show [msg]
+```
+
+## Message Creation (Rossrv)
+In package.xml, include:
+```
+<build_depend>message_generation</build_depend>
+<exec_depend>message_runtime</exec_depend>
+```
+In CMakeList, add message_generation to find_package():
+```
+find_package(catkin REQUIRED COMPONENTS
+   ...
+   message_generation
+)
+```
+At add_message_files, include the name of your message file:
+```
+add_service_files(
+  FILES
+  AddTwoInts.srv
+)
+```
+
+## ROS publisher
+Publisher and subscriber files are put into the "scripts" folder.
+```
+mkdir scripts
+cd scripts
+```
+First step is to import rospy and messages:
+```py
+import rospy
+from std_msgs.msg import String
+
+def talker():
+```
+
+
+
+
 
 
 
