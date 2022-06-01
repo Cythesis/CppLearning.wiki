@@ -33,6 +33,10 @@ catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
 ## Package.xml
 Package.xml is a file that contains the project's:
 - Description
+- Maintainer / Author
+- License / Version
+- URL
+- Dependencies
 
 ### Description
 First update the description tag:
