@@ -99,6 +99,112 @@ roscpp = c++ client library
 - `rosrun [package_name] [node_name]`
 - `rosnode ping my_turtle`
 
+## RQT Graph
+To install RQT, in your terminal:
+```
+sudo apt-get install ros-<distro>-rqt
+sudo apt-get install ros-<distro>-rqt-common-plugins
+```
+In a new terminal:
+```
+rosrun rqt_graph rqt_graph
+```
+
+## ROS Topic
+The rostopic tool allows you to get information about ROS topics.
+- `rostopic -h`
+- `rostopic echo [topic]`
+- `rostopic pub [topic]`
+- `rostopic list -h`
+- `rostopic list -v`
+- `rostopic hz [topic]`
+
+## ROS Messages
+Communication on topics happens by sending ROS messages between nodes. For the publisher (turtle_teleop_key) and subscriber (turtlesim_node) to communicate, the publisher and subscriber must send and receive the same type of message. This means that a topic type is defined by the message type published on it. The type of the message sent on a topic can be determined using rostopic type.
+
+## ROS Service
+Services are another way that nodes can communicate with each other. Services allow nodes to send a request and receive a response. (One time request/response)
+
+### ROS Service
+
+rosservice can easily attach to ROS's client/service framework with services. rosservice has many commands that can be used on services, as shown below:
+```
+rosservice list         print information about active services
+rosservice call         call the service with the provided args
+rosservice type         print service type
+rosservice find         find services by service type
+rosservice uri          print service ROSRPC uri
+```
+
+### ROS Param
+rosparam allows you to store and manipulate data on the ROS [Parameter Server](http://wiki.ros.org/Parameter%20Server). The Parameter Server can store integers, floats, boolean, dictionaries, and lists. rosparam uses the YAML markup language for syntax. In simple cases, YAML looks very natural: 1 is an integer, 1.0 is a float, one is a string, true is a boolean, [1, 2, 3] is a list of integers, and {a: b, c: d} is a dictionary. rosparam has many commands that can be used on parameters, as shown below:
+```
+rosparam set            set parameter
+rosparam get            get parameter
+rosparam load           load parameters from file
+rosparam dump           dump parameters to file
+rosparam delete         delete parameter
+rosparam list           list parameter names
+```
+
+## rosmsg & rossrv
+
+### Files Definition
+msgs are just simple text files with a field type and field name per line. The field types you can use are:
+
+- int8, int16, int32, int64 (plus uint*)
+- float32, float64
+- string
+- time, duration
+- other msg files
+- variable-length array[] and fixed-length array[C]
+
+There is also a special type in ROS: Header, the header contains a timestamp and coordinate frame information that are commonly used in ROS. You will frequently see the first line in a msg file have Header header.
+
+```
+Header header
+string child_frame_id
+geometry_msgs/PoseWithCovariance pose
+geometry_msgs/TwistWithCovariance twist
+```
+
+srv files are just like msg files, except they contain two parts: a request and a response. The two parts are separated by a '---' line. Here is an example of a srv file:
+
+```
+int64 A
+int64 B
+---
+int64 Sum
+```
+
+### Message Creation
+In package.xml, include:
+```
+<build_depend>message_generation</build_depend>
+<exec_depend>message_runtime</exec_depend>
+```
+In CMakeList, add message_generation to find_package():
+```
+find_package(catkin REQUIRED COMPONENTS
+   ...
+   message_generation
+)
+```
+Also make sure you export the message runtime dependency.
+```
+catkin_package(
+  ...
+  CATKIN_DEPENDS message_runtime ...
+  ...)
+```
+
+
+
+
+
+
+
+
 
 
 
